@@ -1,0 +1,392 @@
+{
+  "Index": {
+    "title": "LevUp — Scanner CV untuk Lamaran Global"
+  },
+  "Nav": {
+    "features": "Fitur",
+    "howItWorks": "Cara kerja",
+    "example": "Contoh",
+    "pricing": "Harga",
+    "cta": "Analisis CV"
+  },
+  "Hero": {
+    "badge": "Dari Indonesia → Tembus Perusahaan Global 🚀",
+    "title1": "Lolos ATS",
+    "title2": "sebelum ditolak.",
+    "desc": "Sering di-ghosting perekrut? CV-mu mungkin sudah gugur oleh robot (ATS) sebelum dibaca manusia. LevUp mendiagnosis kesalahan fatal di CV-mu dengan standar internasional dan menuntunmu memperbaikinya dalam hitungan detik.",
+    "btnPrimary": "Analisis CV — Gratis",
+    "btnSecondary": "Lihat cara kerja →",
+    "stats": {
+      "freeValue": "Gratis",
+      "noAccount": "tanpa daftar akun",
+      "catValue": "5+",
+      "category": "kategori masalah ATS dicek",
+      "instValue": "< 30 dtk",
+      "instant": "hasil instan"
+    }
+  },
+  "HeroUpload": {
+    "dragDrop": "Tarik & letakkan CV (PDF) di sini",
+    "orClick": "atau klik untuk memilih file · maks {max} MB",
+    "notSaved": "Tidak disimpan permanen · analisis gratis",
+    "ready": "siap dianalisis",
+    "btnPrimary": "Analisis CV — Gratis",
+    "changeFile": "Ganti file",
+    "step1": "Membaca struktur CV",
+    "step2": "Mengekstrak keahlian & data",
+    "step3": "Menghitung kesesuaian ATS",
+    "step4": "Menyusun analisis",
+    "analyzing": "Menganalisis…",
+    "errPdf": "File harus berformat PDF.",
+    "errSize": "Ukuran maksimal {max} MB.",
+    "errRead": "Gagal membaca CV. Coba lagi.",
+    "errServer": "Gagal terhubung ke server. Coba lagi."
+  },
+  "Pricing": {
+    "badge": "Harga",
+    "title1": "Harga jujur, terjangkau.",
+    "desc": "Mulai gratis. Bayar hanya kalau kamu butuh rincian & rewrite lengkap.",
+    "footerNote": "Pembayaran sedang disiapkan. Untuk sekarang, semua analisis bisa dicoba gratis.",
+    "popular": "Populer",
+    "plans": {
+      "free": {
+        "name": "Gratis",
+        "price": "Rp 0",
+        "period": "",
+        "tagline": "Untuk cek cepat",
+        "cta": "Mulai gratis",
+        "features": [
+          "Skor kesiapan ATS (0–100)",
+          "Jumlah & kategori masalah",
+          "Deteksi data pribadi berisiko",
+          "Unduh laporan ringkas"
+        ]
+      },
+      "single": {
+        "name": "Sekali scan",
+        "price": "Rp 4.900",
+        "period": "/ CV",
+        "tagline": "Bayar saat butuh",
+        "cta": "Segera hadir",
+        "features": [
+          "Semua di paket Gratis",
+          "Rincian tiap masalah",
+          "Cara perbaiki + contoh rewrite",
+          "Unduh laporan lengkap"
+        ]
+      },
+      "subscription": {
+        "name": "Langganan",
+        "price": "Rp 19.000",
+        "period": "/ bln",
+        "tagline": "Paling hemat",
+        "cta": "Segera hadir",
+        "features": [
+          "Semua di Sekali scan",
+          "Analisis CV tanpa batas",
+          "Riwayat laporan tersimpan",
+          "Prioritas fitur baru"
+        ]
+      },
+      "lifetime": {
+        "name": "Lifetime",
+        "price": "Rp 39.000",
+        "period": "/ selamanya",
+        "tagline": "Bayar sekali, pakai terus",
+        "cta": "Segera hadir",
+        "features": [
+          "Semua di Sekali scan",
+          "Analisis CV tanpa batas",
+          "Riwayat laporan tersimpan",
+          "Prioritas fitur baru"
+        ]
+      }
+    }
+  },
+  "HowItWorks": {
+    "badge": "Cara kerja",
+    "title1": "Dari upload ke perbaikan",
+    "title2": "dalam hitungan detik.",
+    "desc": "Tanpa konfigurasi, tanpa daftar akun. Cukup unggah CV-mu dan lihat apa yang perlu diperbaiki sebelum melamar.",
+    "steps": {
+      "0": {
+        "title": "Unggah CV (PDF)",
+        "desc": "Tarik atau pilih file CV kamu. Tanpa daftar akun, dan tidak kami simpan permanen."
+      },
+      "1": {
+        "title": "Analisis instan",
+        "desc": "CV dinilai dengan standar ATS internasional: skor kesiapan plus daftar masalah beserta kategorinya."
+      },
+      "2": {
+        "title": "Perbaiki & unduh",
+        "desc": "Buka rincian tiap masalah, cara memperbaikinya, dan contoh rewrite. Lalu unduh laporannya."
+      }
+    }
+  },
+  "Features": {
+    "badge": "Yang kami periksa",
+    "title": "Dibuat untuk pelamar serius.",
+    "desc": "Lima hal yang paling sering menjatuhkan CV Indonesia di sistem ATS luar negeri — plus skor dan laporan yang bisa diunduh.",
+    "list": {
+      "0": {
+        "title": "Foto & data pribadi",
+        "desc": "Foto, tanggal lahir, status pernikahan, agama, dan gender — ilegal diminta di AS dan memicu bias. Kami tandai untuk dihapus."
+      },
+      "1": {
+        "title": "Keterbacaan ATS",
+        "desc": "Tabel, dua kolom, dan struktur rumit sering dibaca acak oleh parser ATS sampai pengalamanmu terpotong."
+      },
+      "2": {
+        "title": "Kata kunci job desc",
+        "desc": "Kata kunci inti untuk peran yang kamu incar, tapi belum muncul sama sekali di CV."
+      },
+      "3": {
+        "title": "Pencapaian terukur",
+        "desc": "Ubah poin bergaya “daftar tugas” jadi hasil berangka: “kelola tim” → “tumbuhkan tim 3→10”."
+      },
+      "4": {
+        "title": "Kualitas bahasa Inggris",
+        "desc": "Frasa kaku hasil terjemahan harfiah — CV adalah sampel kerja pertamamu untuk posisi remote."
+      },
+      "5": {
+        "title": "Skor & laporan",
+        "desc": "Skor kesiapan ATS 0–100 plus laporan lengkap yang bisa kamu unduh dan simpan sebagai PDF."
+      }
+    }
+  },
+  "SampleReport": {
+    "badge": "Contoh hasil",
+    "title1": "Laporan yang jelas,",
+    "title2": "sekali lihat.",
+    "desc": "Tiap analisis menghasilkan laporan terstruktur: skor per aspek, kata kunci yang ada & hilang, dan penjelasan bahasa manusia soal apa yang perlu diperbaiki.",
+    "highlights": [
+      "Skor kesiapan + rincian tiap masalah",
+      "Kata kunci yang sudah ada vs yang hilang",
+      "Cara memperbaiki + contoh rewrite",
+      "Bisa diunduh & disimpan sebagai PDF"
+    ],
+    "reportHeader": "Contoh laporan LevUp",
+    "reportName": "Andi Pratama — Backend Engineer",
+    "scores": [
+      "Keterbacaan ATS",
+      "Kesesuaian peran — Backend",
+      "Kelengkapan kata kunci",
+      "Kualitas bahasa Inggris"
+    ],
+    "presentKeywords": "Kata kunci yang sudah ada",
+    "missingKeywords": "Kata kunci yang hilang",
+    "summaryTitle": "Ringkasan",
+    "summaryText": "Fondasi teknis kuat, tapi CV memuat data pribadi yang berisiko ditolak ATS global dan poin pengalaman masih bergaya “daftar tugas”. Perbaiki keduanya sebelum melamar untuk menaikkan peluang lolos."
+  },
+  "BeforeAfter": {
+    "badge": "Contoh perbaikan",
+    "title": "Dari “daftar tugas” jadi pencapaian.",
+    "desc1": "Bukan testimoni — ini contoh rewrite yang dihasilkan LevUp. Ganti bagian dalam ",
+    "descBracket": "[kurung siku]",
+    "desc2": " dengan angka aslimu, jangan pakai angka karangan.",
+    "before": "Sebelum",
+    "after": "Sesudah",
+    "examples": {
+      "0": {
+        "tag": "Pencapaian terukur",
+        "before": "Mengelola tim operasional dan memastikan target tercapai.",
+        "after": "Memimpin tim operasional [jumlah] orang, menaikkan pencapaian target dari [X]% ke [Y]% dalam [Z] bulan."
+      },
+      "1": {
+        "tag": "Kualitas bahasa Inggris",
+        "before": "Responsible for make sure the system always running well.",
+        "after": "Owned system reliability, sustaining high uptime across peak traffic."
+      },
+      "2": {
+        "tag": "Pencapaian terukur",
+        "before": "Membuat laporan penjualan setiap bulan.",
+        "after": "Menyusun laporan penjualan bulanan yang memangkas waktu review manajemen [X]%."
+      }
+    }
+  },
+  "CTASection": {
+    "title": "Siap naik level?",
+    "desc": "Tanpa daftar akun, tanpa kartu kredit. Cek CV pertamamu gratis, sekarang — dan tahu persis apa yang perlu diperbaiki.",
+    "btn": "Analisis CV — Gratis"
+  },
+  "HomeFooter": {
+    "desc": "Scanner CV untuk pelamar Indonesia yang mengincar perusahaan global. Cek kesiapan ATS internasional sebelum melamar.",
+    "product": "Produk",
+    "privacyTitle": "Privasi",
+    "privacyDesc": "CV tidak disimpan permanen — dihapus setelah diproses. Analisis gratis berjalan tanpa AI; isi CV dikirim ke layanan AI hanya untuk fitur berbayar.",
+    "copyright": "© 2026 LevUp · Dibuat untuk pelamar Indonesia.",
+    "globalMode": "Mode global · standar ATS internasional",
+    "links": {
+      "0": "Fitur",
+      "1": "Cara kerja",
+      "2": "Contoh laporan",
+      "3": "Harga"
+    }
+  },
+  "ResultsView": {
+    "severity": {
+      "critical": "Kritis",
+      "warning": "Perlu perhatian",
+      "suggestion": "Saran"
+    },
+    "lockedRow": {
+      "title": "Rincian, cara perbaiki & contoh rewrite",
+      "desc": "Terkunci — buka di versi berbayar",
+      "badge": "Berbayar"
+    },
+    "issueDetail": {
+      "fix": "Cara perbaiki",
+      "before": "Sebelum",
+      "after": "Sesudah",
+      "bracketNotice": "Ganti bagian dalam [kurung siku] dengan angka aslimu. Jangan pakai angka karangan — bisa ketahuan saat interview."
+    },
+    "errors": {
+      "emptyCode": "Masukkan kode akses.",
+      "failedUnlock": "Gagal membuka rincian. Coba lagi.",
+      "networkError": "Gagal terhubung ke server. Coba lagi."
+    },
+    "loading": "Memuat hasil…",
+    "summary": {
+      "title": "Hasil analisis CV",
+      "file": "File:"
+    },
+    "categories": {
+      "issuesFound": "masalah ditemukan",
+      "freeBadge": "Gratis: jumlah & kategori"
+    },
+    "keywords": {
+      "matchVs": "Kecocokan kata kunci vs",
+      "targetJobDesc": "job desc target",
+      "matched": "cocok",
+      "missing": "hilang",
+      "notInCV": "Belum ada di CV:",
+      "paywallNotice": "Daftar kata kunci yang hilang tersedia di versi berbayar."
+    },
+    "cta": {
+      "unlockedTitle": "Rincian terbuka — langkah berikutnya",
+      "lockedTitle": "Buka semua rincian, perbaikan & rewrite",
+      "unlockedDesc": "Rincian, cara perbaiki, dan rewrite sudah tampil di atas. Unduh laporannya (bisa disimpan sebagai PDF).",
+      "lockedDesc": "Dapatkan penjelasan tiap masalah, cara memperbaikinya, contoh rewrite, dan laporan yang bisa diunduh.",
+      "placeholder": "Masukkan kode akses",
+      "unlocking": "Membuka…",
+      "unlockBtn": "Buka rincian",
+      "cancel": "Batal",
+      "noCode": "Belum punya kode? Versi berbayar segera hadir.",
+      "unlockFullBtn": "Buka rincian lengkap",
+      "downloadBtn": "Unduh laporan"
+    },
+    "rewrite": {
+      "title": "Perbaiki CV otomatis",
+      "subtitle": "AI menulis ulang CV-mu jadi lebih kuat & ramah ATS.",
+      "intro": "AI menata ulang & memperkuat CV berdasarkan masalah di atas — memperbaiki bahasa, struktur ATS, dan membuang data pribadi berisiko. Angka yang tak ada di CV ditandai <mark>[kurung siku]</mark> untuk kamu isi sendiri (AI tidak mengarang).",
+      "startBtn": "Perbaiki CV otomatis dengan AI",
+      "loading": "AI sedang menulis ulang CV-mu… (~20–40 detik)",
+      "copy": "Salin teks",
+      "copied": "Tersalin ✓",
+      "downloadMd": "Unduh .md",
+      "downloadTxt": "Unduh .txt",
+      "downloadHtml": "Unduh HTML (cetak→PDF)",
+      "changesTitle": "Yang diubah & perlu kamu isi sendiri",
+      "changesNote": "Ganti setiap [kurung siku] dengan angka aslimu — jangan pakai angka karangan.",
+      "regenerate": "Tulis ulang lagi",
+      "copyError": "Gagal menyalin. Coba unduh filenya.",
+      "networkError": "Gagal terhubung ke server. Coba lagi.",
+      "genericError": "Gagal menulis ulang CV. Coba lagi.",
+      "summaryTitle": "Ringkasan",
+      "changesPrintNote": "Catatan: Harap isi data dalam kurung siku dengan angka asli sebelum digunakan."
+    },
+    "backLink": "← Analisis CV lain",
+    "extraction": {
+      "success": "CV berhasil dibaca",
+      "pages": "halaman",
+      "chars": "karakter terekstrak",
+      "hideText": "Sembunyikan teks terekstrak",
+      "showText": "Lihat teks terekstrak",
+      "dummyNote": "Skor & masalah di bawah masih <bold>contoh</bold>.",
+      "ruleBasedNote": "Skor & masalah di bawah dari <bold>analisis cepat gratis</bold> atas isi CV kamu. Rincian & cara perbaiki ada di versi berbayar.",
+      "llmNote": "Skor & masalah di bawah dihasilkan <bold>analisis AI</bold> dari isi CV kamu."
+    },
+    "paywall": {
+      "title": "Versi berbayar segera hadir",
+      "desc": "Rincian tiap masalah, cara perbaiki, rewrite, dan unduh laporan lengkap akan tersedia di versi berbayar. Fitur pembayaran sedang kami siapkan.",
+      "btn": "Mengerti"
+    },
+    "categoryLabels": {
+      "personal_info": "Data pribadi",
+      "ats_readability": "Keterbacaan ATS",
+      "language_quality": "Kualitas bahasa Inggris",
+      "keyword_match": "Kata kunci",
+      "achievements": "Pencapaian terukur"
+    },
+    "scoreBand": {
+      "excellent": "Siap kirim",
+      "good": "Perlu polesan",
+      "fair": "Perlu perbaikan",
+      "poor": "Berisiko tersaring"
+    },
+    "analyzedAtLabel": {
+      "rule_based": "Analisis cepat (gratis)",
+      "llm": "Analisis AI",
+      "dummy": "Contoh analisis"
+    },
+    "ruleIssues": {
+      "photo": "CV menyebut/menyertakan foto",
+      "dob": "Ada tanggal/tempat lahir",
+      "marital": "Ada status pernikahan",
+      "religion": "Ada informasi agama",
+      "gender": "Ada jenis kelamin",
+      "identity": "Ada data identitas (kewarganegaraan/NIK)",
+      "bloodtype": "Ada golongan darah",
+      "bodymetrics": "Ada tinggi/berat badan",
+      "hobbies": "Ada bagian hobi/minat pribadi",
+      "duties": "Sebagian poin masih bergaya \"daftar tugas\", belum pencapaian terukur",
+      "english": "Beberapa frasa bahasa Inggris terasa kaku/klise",
+      "firstperson": "CV memakai kata ganti orang pertama (\"saya\"/\"aku\"/\"I\")"
+    },
+    "ruleSummary": {
+      "perfect": "CV kamu sudah cukup rapi untuk standar ATS internasional — hanya sedikit ruang untuk dipoles.",
+      "intro": "Kami menemukan {count} hal yang bisa menurunkan peluang CV-mu lolos sistem ATS perusahaan global.",
+      "hasPersonal": " Beberapa di antaranya data pribadi yang sebaiknya dihapus untuk lamaran AS/UK/Kanada.",
+      "outro": " Buka rincian tiap masalah, cara memperbaiki, dan contoh rewrite di versi berbayar."
+    },
+    "dummy": {
+      "summary": "CV kamu punya fondasi kuat, tapi ada beberapa hal yang membuatnya berisiko tersaring sistem ATS perusahaan luar negeri dan kurang menonjolkan dampak. Berikut ringkasan masalah yang kami temukan.",
+      "issues": {
+        "photo": {
+          "title": "CV memuat pas foto",
+          "detail": "Untuk lamaran ke perusahaan AS/UK/Kanada, foto sebaiknya dibuang. Parser ATS bisa gagal membaca layout di sekitar foto, dan foto memunculkan risiko bias yang justru dihindari perekrut di sana.",
+          "fix": "Hapus foto dari CV. Ganti ruang yang kosong dengan headline profesional singkat (mis. 'Backend Engineer · 4 thn · Python/Go')."
+        },
+        "personal-fields": {
+          "title": "Ada tanggal lahir & status pernikahan",
+          "detail": "Tanggal lahir, status pernikahan, agama, dan jenis kelamin adalah informasi yang ilegal diminta perekrut di AS. Mencantumkannya membuat CV terlihat tidak familiar dengan norma perekrutan internasional.",
+          "fix": "Hapus tanggal lahir, status pernikahan, agama, dan jenis kelamin. Cukup nama, kota (opsional), email profesional, nomor telepon, dan tautan LinkedIn/portofolio."
+        },
+        "tables": {
+          "title": "Tata letak dua kolom / tabel kompleks",
+          "detail": "Layout dua kolom dan tabel sering membuat ATS membaca teks dengan urutan acak, sehingga pengalaman kerjamu bisa terpotong atau tercampur.",
+          "fix": "Ubah ke satu kolom, urutan kronologis terbalik, tanpa tabel/kotak teks. Gunakan heading standar: Experience, Education, Skills."
+        },
+        "keywords": {
+          "title": "5 kata kunci penting dari job desc belum ada",
+          "detail": "Dibanding deskripsi pekerjaan target, beberapa kata kunci inti belum muncul di CV. ATS memberi skor rendah ketika kata kunci tidak cocok.",
+          "fix": "Selipkan kata kunci yang relevan secara alami di bagian Experience dan Skills — jangan sekadar menumpuk di daftar skill."
+        },
+        "duties": {
+          "title": "Sebagian besar poin masih 'daftar tugas'",
+          "detail": "Poin seperti 'mengelola tim' menjelaskan tugas, bukan hasil. Perekrut global mencari dampak terukur.",
+          "fix": "Ubah tugas jadi pencapaian dengan angka: konteks → aksi → hasil.",
+          "rewriteBefore": "Mengelola tim operasional dan memastikan target tercapai.",
+          "rewriteAfter": "Menumbuhkan tim operasional dari 3 → 10 orang dan menaikkan pencapaian target bulanan 78% → 95% dalam 6 bulan."
+        },
+        "english": {
+          "title": "Beberapa frasa bahasa Inggris terasa kaku",
+          "detail": "Untuk peran remote, CV adalah sampel kerja pertamamu. Frasa hasil terjemahan langsung bisa terlihat kurang natural bagi perekrut penutur asli.",
+          "fix": "Gunakan kata kerja aksi yang umum di CV internasional (Led, Built, Shipped, Reduced) dan hindari terjemahan harfiah.",
+          "rewriteBefore": "Responsible for make sure the system always running well.",
+          "rewriteAfter": "Owned system reliability, sustaining 99.9% uptime across peak traffic."
+        }
+      }
+    }
+  }
+}

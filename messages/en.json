@@ -1,0 +1,392 @@
+{
+  "Index": {
+    "title": "LevUp — CV Scanner for Global Applications"
+  },
+  "Nav": {
+    "features": "Features",
+    "howItWorks": "How it works",
+    "example": "Example",
+    "pricing": "Pricing",
+    "cta": "Scan CV"
+  },
+  "Hero": {
+    "badge": "From Indonesia → Break into Global Companies 🚀",
+    "title1": "Pass ATS",
+    "title2": "before getting rejected.",
+    "desc": "Tired of getting ghosted by recruiters? Your CV might be getting rejected by robots (ATS) before a human even sees it. LevUp diagnoses fatal flaws in your CV using international standards and helps you fix them in seconds.",
+    "btnPrimary": "Scan CV — Free",
+    "btnSecondary": "See how it works →",
+    "stats": {
+      "freeValue": "Free",
+      "noAccount": "no account required",
+      "catValue": "5+",
+      "category": "ATS issue categories checked",
+      "instValue": "< 30 sec",
+      "instant": "instant results"
+    }
+  },
+  "HeroUpload": {
+    "dragDrop": "Drag & drop CV (PDF) here",
+    "orClick": "or click to select file · max {max} MB",
+    "notSaved": "Not saved permanently · free analysis",
+    "ready": "ready to analyze",
+    "btnPrimary": "Scan CV — Free",
+    "changeFile": "Change file",
+    "step1": "Reading CV structure",
+    "step2": "Extracting skills & data",
+    "step3": "Calculating ATS match",
+    "step4": "Compiling analysis",
+    "analyzing": "Analyzing...",
+    "errPdf": "File must be PDF format.",
+    "errSize": "Max size {max} MB.",
+    "errRead": "Failed to read CV. Try again.",
+    "errServer": "Failed to connect to server. Try again."
+  },
+  "Pricing": {
+    "badge": "Pricing",
+    "title1": "Honest, affordable pricing.",
+    "desc": "Start for free. Pay only if you need full details & rewrites.",
+    "footerNote": "Payments are being prepared. For now, all analysis can be tried for free.",
+    "popular": "Popular",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "Rp 0",
+        "period": "",
+        "tagline": "For a quick check",
+        "cta": "Start for free",
+        "features": [
+          "ATS readiness score (0–100)",
+          "Issue count & categories",
+          "Risky personal data detection",
+          "Download brief report"
+        ]
+      },
+      "single": {
+        "name": "Single scan",
+        "price": "Rp 4.900",
+        "period": "/ CV",
+        "tagline": "Pay when needed",
+        "cta": "Coming soon",
+        "features": [
+          "Everything in Free",
+          "Details for each issue",
+          "How to fix + rewrite examples",
+          "Download full report"
+        ]
+      },
+      "subscription": {
+        "name": "Subscription",
+        "price": "Rp 19.000",
+        "period": "/ mo",
+        "tagline": "Best value",
+        "cta": "Coming soon",
+        "features": [
+          "Everything in Single scan",
+          "Unlimited CV analysis",
+          "Saved report history",
+          "Priority new features"
+        ]
+      },
+      "lifetime": {
+        "name": "Lifetime",
+        "price": "Rp 39.000",
+        "period": "/ forever",
+        "tagline": "Pay once, use forever",
+        "cta": "Coming soon",
+        "features": [
+          "Everything in Single scan",
+          "Unlimited CV analysis",
+          "Saved report history",
+          "Priority new features"
+        ]
+      }
+    }
+  },
+  "HowItWorks": {
+    "badge": "How it works",
+    "title1": "From upload to improvement",
+    "title2": "in seconds.",
+    "desc": "No configuration, no account required. Just upload your CV and see what needs to be fixed before applying.",
+    "steps": {
+      "0": {
+        "title": "Upload CV (PDF)",
+        "desc": "Drag or select your CV file. No account required, and we don't save it permanently."
+      },
+      "1": {
+        "title": "Instant analysis",
+        "desc": "CV is evaluated against international ATS standards: readiness score plus a list of issues and their categories."
+      },
+      "2": {
+        "title": "Fix & download",
+        "desc": "Open the details of each issue, how to fix it, and rewrite examples. Then download the report."
+      }
+    }
+  },
+  "Features": {
+    "badge": "What we check",
+    "title": "Built for serious applicants.",
+    "desc": "The five things that most often fail Indonesian CVs in foreign ATS systems — plus a score and downloadable report.",
+    "list": {
+      "0": {
+        "title": "Photos & personal data",
+        "desc": "Photo, birth date, marital status, religion, and gender — illegal to ask for in the US and trigger bias. We flag them for removal."
+      },
+      "1": {
+        "title": "ATS readability",
+        "desc": "Tables, two columns, and complex structures are often read randomly by ATS parsers until your experience is cut off."
+      },
+      "2": {
+        "title": "Job desc keywords",
+        "desc": "Core keywords for the role you're targeting, but haven't appeared on your CV at all."
+      },
+      "3": {
+        "title": "Measurable achievements",
+        "desc": "Change \"to-do list\" style points into numbered results: \"manage team\" → \"grow team 3→10\"."
+      },
+      "4": {
+        "title": "English quality",
+        "desc": "Stiff phrases from literal translations — your CV is your first work sample for a remote position."
+      },
+      "5": {
+        "title": "Score & reports",
+        "desc": "ATS readiness score 0–100 plus a full report that you can download and save as a PDF."
+      }
+    }
+  },
+  "SampleReport": {
+    "badge": "Sample results",
+    "title1": "Clear reports,",
+    "title2": "at a glance.",
+    "desc": "Each analysis generates a structured report: scores per aspect, present & missing keywords, and plain human language explanations of what needs to be fixed.",
+    "highlights": [
+      "Readiness score + issue details",
+      "Present vs missing keywords",
+      "How to fix + rewrite examples",
+      "Downloadable as PDF"
+    ],
+    "reportHeader": "LevUp sample report",
+    "reportName": "Andi Pratama — Backend Engineer",
+    "scores": [
+      "ATS readability",
+      "Role fit — Backend",
+      "Keyword completeness",
+      "English quality"
+    ],
+    "presentKeywords": "Present keywords",
+    "missingKeywords": "Missing keywords",
+    "summaryTitle": "Summary",
+    "summaryText": "Strong technical foundation, but the CV contains personal data that risks rejection by global ATS systems, and experience points are still written like a \"to-do list\". Fix both before applying to increase your chances of passing."
+  },
+  "BeforeAfter": {
+    "badge": "Improvement examples",
+    "title": "From \"to-do list\" to achievements.",
+    "desc1": "Not testimonials — these are rewrite examples generated by LevUp. Replace the parts in ",
+    "descBracket": "[square brackets]",
+    "desc2": " with your actual numbers, don't use fake numbers.",
+    "before": "Before",
+    "after": "After",
+    "examples": {
+      "0": {
+        "tag": "Measurable achievements",
+        "before": "Manage operational team and make sure targets are reached.",
+        "after": "Led a [number]-person operational team, increasing target achievement from [X]% to [Y]% in [Z] months."
+      },
+      "1": {
+        "tag": "English quality",
+        "before": "Responsible for make sure the system always running well.",
+        "after": "Owned system reliability, sustaining high uptime across peak traffic."
+      },
+      "2": {
+        "tag": "Measurable achievements",
+        "before": "Create sales reports every month.",
+        "after": "Compiled monthly sales reports that cut management review time by [X]%."
+      }
+    }
+  },
+  "CTASection": {
+    "title": "Ready to level up?",
+    "desc": "No account, no credit card. Check your first CV for free, right now — and know exactly what needs to be fixed.",
+    "btn": "Scan CV — Free"
+  },
+  "HomeFooter": {
+    "desc": "CV Scanner for Indonesian applicants targeting global companies. Check your international ATS readiness before applying.",
+    "product": "Product",
+    "privacyTitle": "Privacy",
+    "privacyDesc": "CVs are not stored permanently — deleted after processing. Free analysis runs without AI; CV content is sent to AI services only for paid features.",
+    "copyright": "© 2026 LevUp · Built for Indonesian applicants.",
+    "globalMode": "Global mode · international ATS standards",
+    "links": {
+      "0": "Features",
+      "1": "How it works",
+      "2": "Sample report",
+      "3": "Pricing"
+    }
+  },
+  "ResultsView": {
+    "severity": {
+      "critical": "Critical",
+      "warning": "Needs Attention",
+      "suggestion": "Suggestion"
+    },
+    "lockedRow": {
+      "title": "Details, how to fix & rewrite examples",
+      "desc": "Locked — open in paid version",
+      "badge": "Paid"
+    },
+    "issueDetail": {
+      "fix": "How to fix",
+      "before": "Before",
+      "after": "After",
+      "bracketNotice": "Replace the contents in [square brackets] with your actual numbers. Don't use fake numbers — it could be exposed during interviews."
+    },
+    "errors": {
+      "emptyCode": "Enter access code.",
+      "failedUnlock": "Failed to unlock details. Try again.",
+      "networkError": "Failed to connect to server. Try again."
+    },
+    "loading": "Loading results…",
+    "summary": {
+      "title": "CV Analysis Results",
+      "file": "File:"
+    },
+    "categories": {
+      "issuesFound": "issues found",
+      "freeBadge": "Free: count & categories"
+    },
+    "keywords": {
+      "matchVs": "Keyword match vs",
+      "targetJobDesc": "target job desc",
+      "matched": "matched",
+      "missing": "missing",
+      "notInCV": "Not yet in CV:",
+      "paywallNotice": "List of missing keywords is available in the paid version."
+    },
+    "cta": {
+      "unlockedTitle": "Details unlocked — next steps",
+      "lockedTitle": "Unlock all details, fixes & rewrites",
+      "unlockedDesc": "Details, how to fix, and rewrites are now displayed above. Download the report (can be saved as PDF).",
+      "lockedDesc": "Get explanations for every issue, how to fix them, rewrite examples, and a downloadable report.",
+      "placeholder": "Enter access code",
+      "unlocking": "Unlocking…",
+      "unlockBtn": "Unlock details",
+      "cancel": "Cancel",
+      "noCode": "Don't have a code? Paid version coming soon.",
+      "unlockFullBtn": "Unlock full details",
+      "downloadBtn": "Download report"
+    },
+    "rewrite": {
+      "title": "Auto-fix your CV",
+      "subtitle": "AI rewrites your CV to be stronger and ATS-friendly.",
+      "intro": "The AI restructures & strengthens your CV based on the issues above — improving language, ATS structure, and removing risky personal data. Numbers not in your CV are marked <mark>[in brackets]</mark> for you to fill in yourself (the AI does not fabricate).",
+      "startBtn": "Auto-fix my CV with AI",
+      "loading": "AI is rewriting your CV… (~20–40 seconds)",
+      "copy": "Copy text",
+      "copied": "Copied ✓",
+      "downloadMd": "Download .md",
+      "downloadTxt": "Download .txt",
+      "downloadHtml": "Download HTML (print→PDF)",
+      "changesTitle": "What changed & what you must fill in",
+      "changesNote": "Replace each [bracket] with your real numbers — don't use made-up numbers.",
+      "regenerate": "Rewrite again",
+      "copyError": "Copy failed. Try downloading the file instead.",
+      "networkError": "Couldn't reach the server. Try again.",
+      "genericError": "Failed to rewrite the CV. Try again.",
+      "summaryTitle": "Summary",
+      "changesPrintNote": "Note: Please fill in the bracketed data with real numbers before using."
+    },
+    "backLink": "← Analyze another CV",
+    "extraction": {
+      "success": "CV successfully read",
+      "pages": "pages",
+      "chars": "characters extracted",
+      "hideText": "Hide extracted text",
+      "showText": "View extracted text",
+      "dummyNote": "Scores & issues below are still <bold>examples</bold>.",
+      "ruleBasedNote": "Scores & issues below are from a <bold>free quick analysis</bold> of your CV. Details & how to fix are in the paid version.",
+      "llmNote": "Scores & issues below were generated by <bold>AI analysis</bold> of your CV."
+    },
+    "paywall": {
+      "title": "Paid version coming soon",
+      "desc": "Details for every issue, how to fix, rewrites, and full downloadable report will be available in the paid version. Payment features are currently being prepared.",
+      "btn": "Got it"
+    },
+    "categoryLabels": {
+      "personal_info": "Personal data",
+      "ats_readability": "ATS readability",
+      "language_quality": "English quality",
+      "keyword_match": "Keywords",
+      "achievements": "Measurable achievements"
+    },
+    "scoreBand": {
+      "excellent": "Ready to send",
+      "good": "Needs polish",
+      "fair": "Needs improvement",
+      "poor": "Risk of being filtered"
+    },
+    "analyzedAtLabel": {
+      "rule_based": "Quick analysis (free)",
+      "llm": "AI analysis",
+      "dummy": "Example analysis"
+    },
+    "ruleIssues": {
+      "photo": "CV mentions/includes a photo",
+      "dob": "Contains date/place of birth",
+      "marital": "Contains marital status",
+      "religion": "Contains religious information",
+      "gender": "Contains gender information",
+      "identity": "Contains identity data (nationality/ID number)",
+      "bloodtype": "Contains blood type",
+      "bodymetrics": "Contains height/weight",
+      "hobbies": "Contains hobbies/personal interests section",
+      "duties": "Some points are still written as a \"to-do list\", not measurable achievements",
+      "english": "Some English phrases feel stiff/cliché",
+      "firstperson": "CV uses first-person pronouns (\"I\"/\"me\"/\"my\")"
+    },
+    "ruleSummary": {
+      "perfect": "Your CV is quite neat for international ATS standards — with only a little room for polish.",
+      "intro": "We found {count} things that could lower your CV's chances of passing global ATS systems.",
+      "hasPersonal": " Some of these are personal data that should be removed for US/UK/Canada applications.",
+      "outro": " Unlock details for each issue, how to fix them, and rewrite examples in the paid version."
+    },
+    "dummy": {
+      "summary": "Your CV has a strong foundation, but there are a few things that make it risky to be filtered by ATS systems of foreign companies and lack of impact. Here is a summary of the issues we found.",
+      "issues": {
+        "photo": {
+          "title": "CV contains a photo",
+          "detail": "For applications to US/UK/Canada companies, photos should be removed. ATS parsers can fail to read the layout around the photo, and photos introduce bias risks that recruiters there avoid.",
+          "fix": "Remove the photo from your CV. Replace the empty space with a short professional headline (e.g. 'Backend Engineer · 4 yrs · Python/Go')."
+        },
+        "personal-fields": {
+          "title": "Contains date of birth & marital status",
+          "detail": "Date of birth, marital status, religion, and gender are illegal for recruiters to ask in the US. Including them makes your CV look unfamiliar with international recruiting norms.",
+          "fix": "Remove date of birth, marital status, religion, and gender. Just your name, city (optional), professional email, phone number, and LinkedIn/portfolio link."
+        },
+        "tables": {
+          "title": "Two-column layout / complex tables",
+          "detail": "Two-column layouts and tables often cause ATS to read text in random order, so your work experience can be cut off or mixed up.",
+          "fix": "Change to a single column, reverse chronological order, without tables/text boxes. Use standard headings: Experience, Education, Skills."
+        },
+        "keywords": {
+          "title": "5 important keywords from the job desc are missing",
+          "detail": "Compared to the target job description, some core keywords have not appeared in the CV. ATS gives a low score when keywords don't match.",
+          "fix": "Naturally insert relevant keywords in the Experience and Skills sections — don't just stack them in a skills list."
+        },
+        "duties": {
+          "title": "Most points are still a 'task list'",
+          "detail": "Points like 'managed team' describe tasks, not results. Global recruiters look for measurable impact.",
+          "fix": "Turn tasks into achievements with numbers: context → action → result.",
+          "rewriteBefore": "Managed operational team and ensured targets were achieved.",
+          "rewriteAfter": "Grew operational team from 3 → 10 people and increased monthly target achievement 78% → 95% in 6 months."
+        },
+        "english": {
+          "title": "Some English phrases feel stiff",
+          "detail": "For remote roles, your CV is your first work sample. Direct translation phrases can look unnatural to native recruiters.",
+          "fix": "Use common action verbs in international CVs (Led, Built, Shipped, Reduced) and avoid literal translations.",
+          "rewriteBefore": "Responsible for make sure the system always running well.",
+          "rewriteAfter": "Owned system reliability, sustaining 99.9% uptime across peak traffic."
+        }
+      }
+    }
+  }
+}
